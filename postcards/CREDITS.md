@@ -354,3 +354,5 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Zurich | Copied from the existing Alpine ibex emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-alpine-ibex.imageset` | | |
 | Lucerne | Chapel Bridge (roof, posts, flower boxes, piles), Water Tower, hotels and theatre behind, Pilatus | [Lucerne Chapel Bridge.jpg](https://commons.wikimedia.org/wiki/File:Lucerne_Chapel_Bridge.jpg) | Chinalace | CC BY 3.0 |
 | Lucerne | Copied from the existing Alpine ibex emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-alpine-ibex.imageset` | | |
+| Geneva | Jet d'Eau plume, jetty and lighthouse, Quai du Mont-Blanc buildings, Salève, wooded hill and marina, yellow lake boat | [Jet d'Eau @ Lac Léman @ Genève (50686853756).jpg](https://commons.wikimedia.org/wiki/File:Jet_d'Eau_@_Lac_Léman_@_Genève_(50686853756).jpg) | Guilhem Vellut | CC BY 2.0 |
+| Geneva | Copied from the existing Alpine ibex emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-alpine-ibex.imageset` | | |

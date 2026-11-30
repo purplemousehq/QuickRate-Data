@@ -690,6 +690,16 @@
     "mediumX": -4
   },
   {
+    "id": "geneva",
+    "country": "CH",
+    "region": null,
+    "lat": 46.2044,
+    "lon": 6.1432,
+    "emblem": "alpine-ibex",
+    "bundled": false,
+    "greeting": "Bonjour !"
+  },
+  {
     "id": "georgetown",
     "country": "MY",
     "region": null,
