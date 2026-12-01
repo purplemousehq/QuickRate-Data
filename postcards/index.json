@@ -166,6 +166,16 @@
     "greeting": null
   },
   {
+    "id": "bled",
+    "country": "SI",
+    "region": null,
+    "lat": 46.3683,
+    "lon": 14.1146,
+    "emblem": "carniolan-honeybee",
+    "bundled": false,
+    "greeting": "Živjo!"
+  },
+  {
     "id": "bodrum",
     "country": "TR",
     "region": null,
