@@ -369,3 +369,5 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Ghent | Graslei guildhouses, post office tower and spire, quay, boats (traced) | File:Gent - Graslei (48188680341).jpg (Wikimedia Commons) | Fred Romero | CC BY 2.0 |
 | Rovaniemi | Aurora shapes and snow-laden spruce envelopes (read from photo, drawn freehand); reindeer proportions | File:Northern Lights - Sirkka, Kittilä (46211740125).jpg; File:Reindeer in Kilpisjärvi, Enontekiö, Finnish Lapland, 2021 September.jpg (Wikimedia Commons) | Manfred W. (Flickr user, full name on the Commons file page); Ninara | CC BY 2.0; CC BY 2.0 |
 | Rovaniemi | Reindeer stamp | Original drawing | Purplemouse | n/a |
+| Helsinki | Helsinki Cathedral: domes, drum, both porticoes (traced) | File:Finland (Helsinki) Lutheran Cathedral in Senate Square.jpg (Wikimedia Commons) | Güldem Üstün | CC BY 2.0 |
+| Helsinki | Whooper swan stamp: existing emblem copied (same as Olavinlinna) | n/a | Purplemouse | n/a (original drawing) |

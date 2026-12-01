@@ -838,6 +838,16 @@
     "mediumX": 0
   },
   {
+    "id": "helsinki",
+    "country": "FI",
+    "region": null,
+    "lat": 60.1699,
+    "lon": 24.9384,
+    "emblem": "whooper-swan",
+    "bundled": false,
+    "greeting": "Hei!"
+  },
+  {
     "id": "heraklion",
     "country": "GR",
     "region": null,
