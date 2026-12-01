@@ -124,6 +124,16 @@
     "greeting": "Ciao!"
   },
   {
+    "id": "bergen",
+    "country": "NO",
+    "region": null,
+    "lat": 60.3913,
+    "lon": 5.3221,
+    "emblem": "moose",
+    "bundled": false,
+    "greeting": "Hei!"
+  },
+  {
     "id": "berlin",
     "country": "DE",
     "region": null,
@@ -1496,6 +1506,16 @@
     "greeting": "Γεια σου!"
   },
   {
+    "id": "riga",
+    "country": "LV",
+    "region": null,
+    "lat": 56.9496,
+    "lon": 24.1052,
+    "emblem": "white-wagtail",
+    "bundled": false,
+    "greeting": "Sveiki!"
+  },
+  {
     "id": "sa-hegraalula",
     "country": "SA",
     "region": null,
@@ -1752,6 +1772,16 @@
     "greeting": null,
     "mediumZoom": 1.45,
     "mediumX": 5
+  },
+  {
+    "id": "tromso",
+    "country": "NO",
+    "region": null,
+    "lat": 69.6492,
+    "lon": 18.9553,
+    "emblem": "moose",
+    "bundled": false,
+    "greeting": "Hei!"
   },
   {
     "id": "tw-tarokogorge",
@@ -2284,6 +2314,16 @@
     "greeting": "Servus!",
     "mediumZoom": 1.0,
     "mediumX": 15
+  },
+  {
+    "id": "vilnius",
+    "country": "LT",
+    "region": null,
+    "lat": 54.6872,
+    "lon": 25.2797,
+    "emblem": "white-stork",
+    "bundled": false,
+    "greeting": "Labas!"
   },
   {
     "id": "vn-sapa",
