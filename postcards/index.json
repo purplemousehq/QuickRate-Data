@@ -986,6 +986,16 @@
     "greeting": "Servus!"
   },
   {
+    "id": "interlaken",
+    "country": "CH",
+    "region": null,
+    "lat": 46.6863,
+    "lon": 7.8632,
+    "emblem": "alpine-ibex",
+    "bundled": false,
+    "greeting": "Grüezi!"
+  },
+  {
     "id": "is-gullfoss",
     "country": "IS",
     "region": null,
@@ -1168,6 +1178,26 @@
     "emblem": "alpine-ibex",
     "bundled": false,
     "greeting": "Grüezi!"
+  },
+  {
+    "id": "lugano",
+    "country": "CH",
+    "region": null,
+    "lat": 46.0037,
+    "lon": 8.9511,
+    "emblem": "alpine-ibex",
+    "bundled": false,
+    "greeting": "Buongiorno!"
+  },
+  {
+    "id": "luxembourg",
+    "country": "LU",
+    "region": null,
+    "lat": 49.6116,
+    "lon": 6.1319,
+    "emblem": "rose",
+    "bundled": false,
+    "greeting": "Moien!"
   },
   {
     "id": "lv-turaidacastle",

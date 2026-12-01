@@ -371,3 +371,9 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Rovaniemi | Reindeer stamp | Original drawing | Purplemouse | n/a |
 | Helsinki | Helsinki Cathedral: domes, drum, both porticoes (traced) | File:Finland (Helsinki) Lutheran Cathedral in Senate Square.jpg (Wikimedia Commons) | Güldem Üstün | CC BY 2.0 |
 | Helsinki | Whooper swan stamp: existing emblem copied (same as Olavinlinna) | n/a | Purplemouse | n/a (original drawing) |
+| Interlaken | Eiger, Mönch and Jungfrau (faces, snow, rock bands), Tschuggen ridge, mountain station chalets, meadow | [Eiger Mönch Jungfrau im Abendrot (2023-07-27).jpg](https://commons.wikimedia.org/wiki/File:Eiger_Mönch_Jungfrau_im_Abendrot_(2023-07-27).jpg) | Arkelin | CC BY 4.0 |
+| Interlaken | Copied from the existing Alpine ibex emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-alpine-ibex.imageset` | | |
+| Interlaken | Eiger, Mönch and Jungfrau: ridge line, snow caps, rock faces, shaded flanks, the Tschuggen ridge in front | [Eiger Mönch Jungfrau im Abendrot (2023-07-27).jpg](https://commons.wikimedia.org/wiki/File:Eiger_M%C3%B6nch_Jungfrau_im_Abendrot_(2023-07-27).jpg) | Arkelin | CC BY 4.0 |
+| Interlaken | Copied from the existing ibex emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-alpine-ibex.imageset` | | |
+| Lugano | Monte San Salvatore: summit, flanks, forest slope, village strip at the foot, lake and far ranges | [Lugano, San Salvatore from Monte Brè, Tessin, Switzerland-LCCN2001703251.jpg](https://commons.wikimedia.org/wiki/File:Lugano,_San_Salvatore_from_Monte_Br%C3%A8,_Tessin,_Switzerland-LCCN2001703251.jpg) | Photochrom Print Collection | Public domain |
+| Lugano | Copied from the existing ibex emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-alpine-ibex.imageset` | | |
