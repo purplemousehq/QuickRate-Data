@@ -24,6 +24,16 @@
     "mediumX": 63
   },
   {
+    "id": "antwerp",
+    "country": "BE",
+    "region": null,
+    "lat": 51.2194,
+    "lon": 4.4025,
+    "emblem": "swan",
+    "bundled": false,
+    "greeting": "Hallo!"
+  },
+  {
     "id": "ar-peritomoreno",
     "country": "AR",
     "region": null,
@@ -186,6 +196,16 @@
     "emblem": "toucan",
     "bundled": false,
     "greeting": null
+  },
+  {
+    "id": "bruges",
+    "country": "BE",
+    "region": null,
+    "lat": 51.2093,
+    "lon": 3.2247,
+    "emblem": "swan",
+    "bundled": false,
+    "greeting": "Hallo!"
   },
   {
     "id": "brussels",
@@ -720,6 +740,16 @@
     "greeting": "Selamat datang!",
     "mediumZoom": 1.15,
     "mediumX": 0
+  },
+  {
+    "id": "ghent",
+    "country": "BE",
+    "region": null,
+    "lat": 51.0543,
+    "lon": 3.7174,
+    "emblem": "swan",
+    "bundled": false,
+    "greeting": "Hallo!"
   },
   {
     "id": "goreme",
@@ -1514,6 +1544,16 @@
     "emblem": "white-wagtail",
     "bundled": false,
     "greeting": "Sveiki!"
+  },
+  {
+    "id": "rovaniemi",
+    "country": "FI",
+    "region": null,
+    "lat": 66.5039,
+    "lon": 25.7294,
+    "emblem": "reindeer",
+    "bundled": false,
+    "greeting": "Hei!"
   },
   {
     "id": "sa-hegraalula",

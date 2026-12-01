@@ -364,3 +364,8 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Bergen | Copied from the existing moose emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-moose.imageset` | | |
 | Tromso | Arctic Cathedral: tilted triangular front, glass facade, white tower, side wings, mountains, bridge | [Tromsdalen kirke (Ishavskatedralen) - The Arctic Cathedral (5557802765).jpg](https://commons.wikimedia.org/wiki/File:Tromsdalen_kirke_(Ishavskatedralen)_-_The_Arctic_Cathedral_(5557802765).jpg) | The Municipality of Tromsø from Tromsø, Norway | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) |
 | Tromso | Copied from the existing moose emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-moose.imageset` | | |
+| Bruges | Belfry, gabled canal houses, weeping willow, quay (traced) | File:Bruges, the Dijver canal, view to the Belfry.JPG (Wikimedia Commons) | Dguendel | CC BY 4.0 |
+| Antwerp | Cathedral of Our Lady tower, nave and side spire, flanking buildings (traced) | File:Antwerpen kathedraal 02.JPG (Wikimedia Commons) | Ad Meskens | CC BY 3.0 |
+| Ghent | Graslei guildhouses, post office tower and spire, quay, boats (traced) | File:Gent - Graslei (48188680341).jpg (Wikimedia Commons) | Fred Romero | CC BY 2.0 |
+| Rovaniemi | Aurora shapes and snow-laden spruce envelopes (read from photo, drawn freehand); reindeer proportions | File:Northern Lights - Sirkka, Kittilä (46211740125).jpg; File:Reindeer in Kilpisjärvi, Enontekiö, Finnish Lapland, 2021 September.jpg (Wikimedia Commons) | Manfred W. (Flickr user, full name on the Commons file page); Ninara | CC BY 2.0; CC BY 2.0 |
+| Rovaniemi | Reindeer stamp | Original drawing | Purplemouse | n/a |
