@@ -1,5 +1,15 @@
 [
   {
+    "id": "abudhabi",
+    "country": "AE",
+    "region": null,
+    "lat": 24.4539,
+    "lon": 54.3773,
+    "emblem": "falcon",
+    "bundled": false,
+    "greeting": "مرحبا!"
+  },
+  {
     "id": "ae-liwaoasis",
     "country": "AE",
     "region": null,
@@ -600,6 +610,16 @@
     "greeting": null
   },
   {
+    "id": "doha",
+    "country": "QA",
+    "region": null,
+    "lat": 25.2854,
+    "lon": 51.531,
+    "emblem": "arabian-oryx",
+    "bundled": false,
+    "greeting": "مرحبا!"
+  },
+  {
     "id": "dublin",
     "country": "IE",
     "region": null,
@@ -1038,6 +1058,16 @@
     "greeting": "नमस्ते!",
     "mediumZoom": 1.15,
     "mediumX": 0
+  },
+  {
+    "id": "jeddah",
+    "country": "SA",
+    "region": null,
+    "lat": 21.5433,
+    "lon": 39.1728,
+    "emblem": "arabian-horse",
+    "bundled": false,
+    "greeting": "مرحبا!"
   },
   {
     "id": "jeju",
@@ -1480,6 +1510,16 @@
     "greeting": null
   },
   {
+    "id": "petra",
+    "country": "JO",
+    "region": null,
+    "lat": 30.3285,
+    "lon": 35.4444,
+    "emblem": "black-iris",
+    "bundled": false,
+    "greeting": "أهلاً!"
+  },
+  {
     "id": "ph-chocolatehills",
     "country": "PH",
     "region": null,
@@ -1594,6 +1634,16 @@
     "emblem": "white-wagtail",
     "bundled": false,
     "greeting": "Sveiki!"
+  },
+  {
+    "id": "riyadh",
+    "country": "SA",
+    "region": null,
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "emblem": "arabian-horse",
+    "bundled": false,
+    "greeting": "مرحبا!"
   },
   {
     "id": "rovaniemi",
