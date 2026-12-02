@@ -34,6 +34,16 @@
     "mediumX": 63
   },
   {
+    "id": "algarve",
+    "country": "PT",
+    "region": null,
+    "lat": 37.1028,
+    "lon": -8.673,
+    "emblem": "barcelos-rooster",
+    "bundled": false,
+    "greeting": "Olá!"
+  },
+  {
     "id": "antwerp",
     "country": "BE",
     "region": null,
@@ -226,6 +236,16 @@
     "emblem": "toucan",
     "bundled": false,
     "greeting": null
+  },
+  {
+    "id": "bratislava",
+    "country": "SK",
+    "region": null,
+    "lat": 48.1486,
+    "lon": 17.1077,
+    "emblem": "tatra-chamois",
+    "bundled": false,
+    "greeting": "Ahoj!"
   },
   {
     "id": "bruges",
@@ -746,6 +766,16 @@
     "emblem": "cornflower",
     "bundled": false,
     "greeting": "Hallo!"
+  },
+  {
+    "id": "funchal",
+    "country": "PT",
+    "region": null,
+    "lat": 32.6669,
+    "lon": -16.9241,
+    "emblem": "bird-of-paradise",
+    "bundled": false,
+    "greeting": "Olá!"
   },
   {
     "id": "gb-stonehenge",
@@ -1590,6 +1620,16 @@
     "emblem": "white-stork",
     "bundled": false,
     "greeting": null
+  },
+  {
+    "id": "porto",
+    "country": "PT",
+    "region": null,
+    "lat": 41.1579,
+    "lon": -8.6291,
+    "emblem": "barcelos-rooster",
+    "bundled": false,
+    "greeting": "Olá!"
   },
   {
     "id": "positano",
