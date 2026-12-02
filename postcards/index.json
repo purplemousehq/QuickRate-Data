@@ -1632,6 +1632,16 @@
     "greeting": null
   },
   {
+    "id": "pontadelgada",
+    "country": "PT",
+    "region": null,
+    "lat": 37.7412,
+    "lon": -25.6756,
+    "emblem": "barcelos-rooster",
+    "bundled": false,
+    "greeting": "Olá!"
+  },
+  {
     "id": "porto",
     "country": "PT",
     "region": null,

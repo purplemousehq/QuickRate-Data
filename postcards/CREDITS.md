@@ -401,3 +401,5 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Bratislava | Bratislava Castle: block, red roof and dormers, four corner towers with spires, window rows, lower wall and bastion | [Bratislava Castle (10267167765).jpg](https://commons.wikimedia.org/wiki/File:Bratislava_Castle_(10267167765).jpg) | Jorge Láscar | CC BY 2.0 |
 | Bratislava | Drawn from general knowledge of the animal; no photo reference | | | |
 | Cardiff | Norman keep, gatehouse tower, drum, curtain wall, stairs, mound, north gate tower | [Cardiff Castle Keep 2024.jpg](https://commons.wikimedia.org/wiki/File:Cardiff_Castle_Keep_2024.jpg) | Mac Edmunds | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) |
+| Ponta Delgada (Azores) | Sete Cidades: crater rim wall, blue far lake, green near lake, causeway bridge, island, forested peninsulas, meadows | [Sete Cidades - panoramio (90).jpg](https://commons.wikimedia.org/wiki/File:Sete_Cidades_-_panoramio_(90).jpg) | JCNazza | CC BY 3.0 |
+| Ponta Delgada (Azores) | Copied from the existing Barcelos rooster emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-barcelos-rooster.imageset` | | |
