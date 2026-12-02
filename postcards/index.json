@@ -134,6 +134,16 @@
     "mediumX": 0
   },
   {
+    "id": "belfast",
+    "country": "GB",
+    "region": null,
+    "lat": 54.5973,
+    "lon": -5.9301,
+    "emblem": "flax-flower",
+    "bundled": false,
+    "greeting": "Hello!"
+  },
+  {
     "id": "bellagio",
     "country": "IT",
     "region": null,
@@ -1178,6 +1188,16 @@
     "mediumX": 9
   },
   {
+    "id": "liverpool",
+    "country": "GB",
+    "region": null,
+    "lat": 53.4084,
+    "lon": -2.9916,
+    "emblem": "tudor-rose",
+    "bundled": false,
+    "greeting": "Hello!"
+  },
+  {
     "id": "losangeles",
     "country": "US",
     "region": "CA",
@@ -1478,6 +1498,16 @@
     "emblem": "moose",
     "bundled": false,
     "greeting": "Hei!"
+  },
+  {
+    "id": "oxford",
+    "country": "GB",
+    "region": null,
+    "lat": 51.752,
+    "lon": -1.2577,
+    "emblem": "tudor-rose",
+    "bundled": false,
+    "greeting": "Hello!"
   },
   {
     "id": "palma",
@@ -2516,6 +2546,16 @@
     "emblem": "giant-panda",
     "bundled": false,
     "greeting": "你好!"
+  },
+  {
+    "id": "york",
+    "country": "GB",
+    "region": null,
+    "lat": 53.96,
+    "lon": -1.0873,
+    "emblem": "tudor-rose",
+    "bundled": false,
+    "greeting": "Hello!"
   },
   {
     "id": "za-kruger",
