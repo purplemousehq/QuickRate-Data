@@ -436,6 +436,16 @@
     "mediumX": -17
   },
   {
+    "id": "cardiff",
+    "country": "GB",
+    "region": null,
+    "lat": 51.4816,
+    "lon": -3.1791,
+    "emblem": "daffodil",
+    "bundled": false,
+    "greeting": "Hello!"
+  },
+  {
     "id": "ch-landwasserviaduct",
     "country": "CH",
     "region": null,

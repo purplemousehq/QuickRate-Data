@@ -400,3 +400,4 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Funchal (Madeira) | Drawn from general knowledge of the flower; no photo reference | | | |
 | Bratislava | Bratislava Castle: block, red roof and dormers, four corner towers with spires, window rows, lower wall and bastion | [Bratislava Castle (10267167765).jpg](https://commons.wikimedia.org/wiki/File:Bratislava_Castle_(10267167765).jpg) | Jorge Láscar | CC BY 2.0 |
 | Bratislava | Drawn from general knowledge of the animal; no photo reference | | | |
+| Cardiff | Norman keep, gatehouse tower, drum, curtain wall, stairs, mound, north gate tower | [Cardiff Castle Keep 2024.jpg](https://commons.wikimedia.org/wiki/File:Cardiff_Castle_Keep_2024.jpg) | Mac Edmunds | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) |
