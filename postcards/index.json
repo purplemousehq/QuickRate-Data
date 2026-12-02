@@ -446,6 +446,16 @@
     "greeting": "Hello!"
   },
   {
+    "id": "casablanca",
+    "country": "MA",
+    "region": null,
+    "lat": 33.5731,
+    "lon": -7.5898,
+    "emblem": "fennec-fox",
+    "bundled": false,
+    "greeting": "مرحبا!"
+  },
+  {
     "id": "ch-landwasserviaduct",
     "country": "CH",
     "region": null,
