@@ -458,6 +458,16 @@
     "mediumX": -18
   },
   {
+    "id": "chefchaouen",
+    "country": "MA",
+    "region": null,
+    "lat": 35.1688,
+    "lon": -5.2636,
+    "emblem": "fennec-fox",
+    "bundled": false,
+    "greeting": "مرحبا!"
+  },
+  {
     "id": "chengdu",
     "country": "CN",
     "region": null,
@@ -732,6 +742,16 @@
     "greeting": null,
     "mediumZoom": 1.0,
     "mediumX": 0
+  },
+  {
+    "id": "fes",
+    "country": "MA",
+    "region": null,
+    "lat": 34.0331,
+    "lon": -5.0003,
+    "emblem": "fennec-fox",
+    "bundled": false,
+    "greeting": "مرحبا!"
   },
   {
     "id": "fi-olavinlinna",
@@ -1956,6 +1976,16 @@
     "emblem": "prickly-pear",
     "bundled": false,
     "greeting": "Ciao!"
+  },
+  {
+    "id": "telaviv",
+    "country": "IL",
+    "region": null,
+    "lat": 32.0853,
+    "lon": 34.7818,
+    "emblem": "hoopoe",
+    "bundled": false,
+    "greeting": "שלום!"
   },
   {
     "id": "tenerife",
