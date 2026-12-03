@@ -216,6 +216,16 @@
     "greeting": "Merhaba!"
   },
   {
+    "id": "bogota",
+    "country": "CO",
+    "region": null,
+    "lat": 4.711,
+    "lon": -74.0721,
+    "emblem": "cattleya-orchid",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "boston",
     "country": "US",
     "region": "MA",
@@ -602,6 +612,16 @@
     "emblem": "mariposa",
     "bundled": false,
     "greeting": null
+  },
+  {
+    "id": "cusco",
+    "country": "PE",
+    "region": null,
+    "lat": -13.5319,
+    "lon": -71.9675,
+    "emblem": "llama",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "cy-capegreco",
