@@ -1320,6 +1320,16 @@
     "mediumX": 98
   },
   {
+    "id": "loscabos",
+    "country": "MX",
+    "region": null,
+    "lat": 22.8905,
+    "lon": -109.9167,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "lt-trakai",
     "country": "LT",
     "region": null,
@@ -1434,6 +1444,16 @@
     "greeting": "G'day!",
     "mediumZoom": 1.25,
     "mediumX": 35
+  },
+  {
+    "id": "mexicocity",
+    "country": "MX",
+    "region": null,
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "miami",
@@ -1712,6 +1732,16 @@
     "greeting": null
   },
   {
+    "id": "playadelcarmen",
+    "country": "MX",
+    "region": null,
+    "lat": 20.6296,
+    "lon": -87.0739,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "pontadelgada",
     "country": "PT",
     "region": null,
@@ -1876,6 +1906,16 @@
     "emblem": "txapela",
     "bundled": false,
     "greeting": "Kaixo!"
+  },
+  {
+    "id": "santiagochile",
+    "country": "CL",
+    "region": null,
+    "lat": -33.4489,
+    "lon": -70.6693,
+    "emblem": "copihue-flower",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "santiagocompostela",
@@ -2122,6 +2162,16 @@
     "emblem": "moose",
     "bundled": false,
     "greeting": "Hei!"
+  },
+  {
+    "id": "tulum",
+    "country": "MX",
+    "region": null,
+    "lat": 20.2114,
+    "lon": -87.4654,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "tw-tarokogorge",
