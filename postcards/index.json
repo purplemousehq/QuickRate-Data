@@ -456,6 +456,16 @@
     "mediumX": -17
   },
   {
+    "id": "capetown",
+    "country": "ZA",
+    "region": null,
+    "lat": -33.9249,
+    "lon": 18.4241,
+    "emblem": "king-protea",
+    "bundled": false,
+    "greeting": "Hello!"
+  },
+  {
     "id": "cardiff",
     "country": "GB",
     "region": null,
@@ -1400,6 +1410,16 @@
     "greeting": "Moien!"
   },
   {
+    "id": "luxor",
+    "country": "EG",
+    "region": null,
+    "lat": 25.6872,
+    "lon": 32.6396,
+    "emblem": "blue-lotus",
+    "bundled": false,
+    "greeting": "أهلاً!"
+  },
+  {
     "id": "lv-turaidacastle",
     "country": "LV",
     "region": null,
@@ -2042,6 +2062,16 @@
     "greeting": "你好!",
     "mediumZoom": 1.05,
     "mediumX": 3
+  },
+  {
+    "id": "sharm",
+    "country": "EG",
+    "region": null,
+    "lat": 27.9158,
+    "lon": 34.33,
+    "emblem": "blue-lotus",
+    "bundled": false,
+    "greeting": "أهلاً!"
   },
   {
     "id": "si-predjamacastle",
