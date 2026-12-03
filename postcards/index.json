@@ -1046,6 +1046,16 @@
     "greeting": null
   },
   {
+    "id": "hurghada",
+    "country": "EG",
+    "region": null,
+    "lat": 27.2579,
+    "lon": 33.8116,
+    "emblem": "blue-lotus",
+    "bundled": false,
+    "greeting": "أهلاً!"
+  },
+  {
     "id": "ibiza",
     "country": "ES",
     "region": null,
@@ -1190,6 +1200,16 @@
     "emblem": "black-iris",
     "bundled": false,
     "greeting": null
+  },
+  {
+    "id": "johannesburg",
+    "country": "ZA",
+    "region": null,
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "emblem": "king-protea",
+    "bundled": false,
+    "greeting": "Hello!"
   },
   {
     "id": "jp-himejicastle",
