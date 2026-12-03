@@ -280,6 +280,16 @@
     "mediumX": 36
   },
   {
+    "id": "buenosaires",
+    "country": "AR",
+    "region": null,
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "emblem": "rufous-hornero",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "busan",
     "country": "KR",
     "region": null,
@@ -1776,6 +1786,16 @@
     "greeting": "Sveiki!"
   },
   {
+    "id": "rio",
+    "country": "BR",
+    "region": null,
+    "lat": -22.9068,
+    "lon": -43.1729,
+    "emblem": "toucan",
+    "bundled": false,
+    "greeting": "Olá!"
+  },
+  {
     "id": "riyadh",
     "country": "SA",
     "region": null,
@@ -1856,6 +1876,16 @@
     "emblem": "owl-of-athena",
     "bundled": false,
     "greeting": "Γεια σου!"
+  },
+  {
+    "id": "saopaulo",
+    "country": "BR",
+    "region": null,
+    "lat": -23.5505,
+    "lon": -46.6333,
+    "emblem": "toucan",
+    "bundled": false,
+    "greeting": "Olá!"
   },
   {
     "id": "sapporo",
@@ -2696,6 +2726,16 @@
     "emblem": "dalmatian-dog",
     "bundled": false,
     "greeting": "Bok!"
+  },
+  {
+    "id": "zanzibar",
+    "country": "TZ",
+    "region": null,
+    "lat": -6.1659,
+    "lon": 39.2026,
+    "emblem": "clove",
+    "bundled": false,
+    "greeting": "Karibu!"
   },
   {
     "id": "zermatt",
