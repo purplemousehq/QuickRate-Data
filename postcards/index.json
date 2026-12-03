@@ -1574,6 +1574,16 @@
     "greeting": "こんにちは!"
   },
   {
+    "id": "nairobi",
+    "country": "KE",
+    "region": null,
+    "lat": -1.2921,
+    "lon": 36.8219,
+    "emblem": "umbrella-thorn-acacia",
+    "bundled": false,
+    "greeting": "Jambo!"
+  },
+  {
     "id": "naples",
     "country": "IT",
     "region": null,
