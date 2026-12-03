@@ -1246,6 +1246,16 @@
     "mediumX": 0
   },
   {
+    "id": "lima",
+    "country": "PE",
+    "region": null,
+    "lat": -12.0464,
+    "lon": -77.0428,
+    "emblem": "llama",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "lisbon",
     "country": "PT",
     "region": null,
@@ -1348,6 +1358,16 @@
     "emblem": "fennec-fox",
     "bundled": false,
     "greeting": null
+  },
+  {
+    "id": "machupicchu",
+    "country": "PE",
+    "region": null,
+    "lat": -13.1631,
+    "lon": -72.545,
+    "emblem": "llama",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "manila",
