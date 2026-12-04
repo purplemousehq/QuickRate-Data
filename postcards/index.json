@@ -472,6 +472,16 @@
     "greeting": null
   },
   {
+    "id": "cairns",
+    "country": "AU",
+    "region": null,
+    "lat": -16.9186,
+    "lon": 145.7781,
+    "emblem": "kangaroo",
+    "bundled": false,
+    "greeting": "G'day!"
+  },
+  {
     "id": "cairo",
     "country": "EG",
     "region": null,
@@ -1362,6 +1372,16 @@
     "emblem": "white-stork",
     "bundled": false,
     "greeting": "Cześć!"
+  },
+  {
+    "id": "lafortuna",
+    "country": "CR",
+    "region": null,
+    "lat": 10.4679,
+    "lon": -84.6427,
+    "emblem": "toucan",
+    "bundled": false,
+    "greeting": "¡Pura vida!"
   },
   {
     "id": "lasvegas",
