@@ -256,6 +256,16 @@
     "greeting": "¡Hola!"
   },
   {
+    "id": "borobudur",
+    "country": "ID",
+    "region": null,
+    "lat": -7.6079,
+    "lon": 110.2038,
+    "emblem": "frangipani",
+    "bundled": false,
+    "greeting": "Halo!"
+  },
+  {
     "id": "boston",
     "country": "US",
     "region": "MA",
@@ -866,6 +876,16 @@
     "greeting": null,
     "mediumZoom": 1.1,
     "mediumX": -30
+  },
+  {
+    "id": "fr-provencelavender",
+    "country": "FR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "gallic-rooster",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "frankfurt",
@@ -1974,6 +1994,16 @@
     "emblem": "fleur-de-lis",
     "bundled": false,
     "greeting": "Bonjour !"
+  },
+  {
+    "id": "queenstown",
+    "country": "NZ",
+    "region": null,
+    "lat": -45.0312,
+    "lon": 168.6626,
+    "emblem": "kiwi",
+    "bundled": false,
+    "greeting": "Kia ora!"
   },
   {
     "id": "reykjavik",
