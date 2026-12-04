@@ -120,6 +120,16 @@
     "mediumX": 69
   },
   {
+    "id": "austin",
+    "country": "US",
+    "region": "TX",
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "emblem": "bluebonnet",
+    "bundled": false,
+    "greeting": "Howdy!"
+  },
+  {
     "id": "bali",
     "country": "ID",
     "region": null,
@@ -1294,6 +1304,16 @@
     "greeting": null
   },
   {
+    "id": "keywest",
+    "country": "US",
+    "region": "FL",
+    "lat": 24.5551,
+    "lon": -81.78,
+    "emblem": "orange-blossom",
+    "bundled": false,
+    "greeting": "Hello!"
+  },
+  {
     "id": "kh-tonlesap",
     "country": "KH",
     "region": null,
@@ -1652,6 +1672,16 @@
     "emblem": "coral-horn",
     "bundled": false,
     "greeting": "Ciao!"
+  },
+  {
+    "id": "nashville",
+    "country": "US",
+    "region": "TN",
+    "lat": 36.1627,
+    "lon": -86.7816,
+    "emblem": "iris",
+    "bundled": false,
+    "greeting": "Hello!"
   },
   {
     "id": "neworleans",
@@ -2014,6 +2044,16 @@
     "emblem": "edelweiss",
     "bundled": false,
     "greeting": "Servus!"
+  },
+  {
+    "id": "sandiego",
+    "country": "US",
+    "region": "CA",
+    "lat": 32.7157,
+    "lon": -117.1611,
+    "emblem": "california-poppy",
+    "bundled": false,
+    "greeting": "Hello!"
   },
   {
     "id": "sanfrancisco",
