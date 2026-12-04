@@ -1936,6 +1936,16 @@
     "mediumX": 6
   },
   {
+    "id": "puertovallarta",
+    "country": "MX",
+    "region": null,
+    "lat": 20.6534,
+    "lon": -105.2253,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "puntacana",
     "country": "DO",
     "region": null,
@@ -2860,6 +2870,16 @@
     "greeting": "Hello!",
     "mediumZoom": 1.05,
     "mediumX": 27
+  },
+  {
+    "id": "varadero",
+    "country": "CU",
+    "region": null,
+    "lat": 23.1539,
+    "lon": -81.2528,
+    "emblem": "mariposa",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "venice",
