@@ -1008,6 +1008,16 @@
     "mediumX": 0
   },
   {
+    "id": "havana",
+    "country": "CU",
+    "region": null,
+    "lat": 23.1136,
+    "lon": -82.3666,
+    "emblem": "mariposa",
+    "bundled": false,
+    "greeting": "¡Hola!"
+  },
+  {
     "id": "helsinki",
     "country": "FI",
     "region": null,
@@ -1528,6 +1538,16 @@
     "mediumX": 56
   },
   {
+    "id": "montegobay",
+    "country": "JM",
+    "region": null,
+    "lat": 18.4762,
+    "lon": -77.8939,
+    "emblem": "doctor-bird",
+    "bundled": false,
+    "greeting": "Wah gwaan!"
+  },
+  {
     "id": "montreal",
     "country": "CA",
     "region": "QC",
@@ -1884,6 +1904,16 @@
     "greeting": null,
     "mediumZoom": 1.2,
     "mediumX": 6
+  },
+  {
+    "id": "puntacana",
+    "country": "DO",
+    "region": null,
+    "lat": 18.5601,
+    "lon": -68.3725,
+    "emblem": "bayahibe-rose",
+    "bundled": false,
+    "greeting": "¡Hola!"
   },
   {
     "id": "qa-inlandsea",
