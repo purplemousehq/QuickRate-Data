@@ -928,6 +928,16 @@
     "greeting": "Olá!"
   },
   {
+    "id": "gb-oldmanofstorrisleofskye",
+    "country": "GB",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "thistle",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "gb-stonehenge",
     "country": "GB",
     "region": null,
@@ -1672,6 +1682,26 @@
     "greeting": null,
     "mediumZoom": 1.1,
     "mediumX": 6
+  },
+  {
+    "id": "mx-guanajuato",
+    "country": "MX",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "mx-teotihuacan",
+    "country": "MX",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "dahlia",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "my-mountkinabalu",
