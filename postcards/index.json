@@ -728,6 +728,16 @@
     "mediumX": 20
   },
   {
+    "id": "de-rhinegorge",
+    "country": "DE",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "cornflower",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "delhi",
     "country": "IN",
     "region": null,
@@ -2454,6 +2464,26 @@
     "greeting": null
   },
   {
+    "id": "us-ca-bixbycreekbridgebigsur",
+    "country": "US",
+    "region": "CA",
+    "lat": null,
+    "lon": null,
+    "emblem": "california-poppy",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "us-ca-giantsequoiagrove",
+    "country": "US",
+    "region": "CA",
+    "lat": null,
+    "lon": null,
+    "emblem": "california-poppy",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "us-ca-yosemitevalley",
     "country": "US",
     "region": "CA",
@@ -2496,6 +2526,16 @@
     "greeting": null
   },
   {
+    "id": "us-fl-everglades",
+    "country": "US",
+    "region": "FL",
+    "lat": null,
+    "lon": null,
+    "emblem": "orange-blossom",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "us-fl-kennedyspacecenter",
     "country": "US",
     "region": "FL",
@@ -2506,6 +2546,16 @@
     "greeting": null,
     "mediumZoom": 1.05,
     "mediumX": 60
+  },
+  {
+    "id": "us-fl-sevenmilebridgefloridakeys",
+    "country": "US",
+    "region": "FL",
+    "lat": null,
+    "lon": null,
+    "emblem": "orange-blossom",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "us-ga-forsythparksavannah",
@@ -2714,6 +2764,16 @@
     "lat": null,
     "lon": null,
     "emblem": "bighorn-sheep",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "us-ny-montaukpointlighthouse",
+    "country": "US",
+    "region": "NY",
+    "lat": null,
+    "lon": null,
+    "emblem": "bluebird",
     "bundled": false,
     "greeting": null
   },
