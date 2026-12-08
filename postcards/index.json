@@ -842,6 +842,26 @@
     "greeting": "Merhaba!"
   },
   {
+    "id": "es-aqueductofsegovia",
+    "country": "ES",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "carnation",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "es-casascolgadascuenca",
+    "country": "ES",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "carnation",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "es-puentenuevoronda",
     "country": "ES",
     "region": null,
@@ -926,6 +946,16 @@
     "emblem": "bird-of-paradise",
     "bundled": false,
     "greeting": "Olá!"
+  },
+  {
+    "id": "gb-giantscauseway",
+    "country": "GB",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "flax-flower",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "gb-oldmanofstorrisleofskye",
@@ -2420,6 +2450,26 @@
     "greeting": "Hello!",
     "mediumZoom": 1.0,
     "mediumX": 50
+  },
+  {
+    "id": "tr-mountnemrut",
+    "country": "TR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "evil-eye-bead",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "tr-oludeniz",
+    "country": "TR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "evil-eye-bead",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "tr-pamukkale",

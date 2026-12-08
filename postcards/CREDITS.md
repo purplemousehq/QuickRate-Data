@@ -509,3 +509,13 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Teotihuacan | Pyramid of the Sun: outline, four tiers and ledges, central stairway, base platform wall. Foreground platforms along the Avenue of the Dead drawn from general knowledge after looking at the avenue photo (not traced) | [Teotihuacan, Pyramid of the Sun (20064112414).jpg](https://commons.wikimedia.org/wiki/File:Teotihuacan,_Pyramid_of_the_Sun_(20064112414).jpg) | Arian Zwegers | CC BY 2.0 |
 | Teotihuacan | Avenue of the Dead platform shapes (looked at only) | [Teotihuacan, Pyramid of the Sun and Avenue of the Dead (20686678965).jpg](https://commons.wikimedia.org/wiki/File:Teotihuacan,_Pyramid_of_the_Sun_and_Avenue_of_the_Dead_(20686678965).jpg) | Arian Zwegers | CC BY 2.0 |
 | Teotihuacan | Copied from the existing dahlia emblem (same subject) | existing `QuickRateWidget/Postcards.xcassets/em-dahlia.imageset` | | |
+| Aqueduct of Segovia | Aqueduct of Segovia: pier positions, two-tier arches, crest line, lamp post, roundabout lawn | [Acueducto de Segovia (53292808204).jpg](https://commons.wikimedia.org/wiki/File:Acueducto_de_Segovia_(53292808204).jpg) | Jorge Franganillo | CC BY 2.0 |
+| Aqueduct of Segovia | Copied from the Madrid emblem; no new reference | | | |
+| Casas Colgadas, Cuenca | Casas Colgadas: house block outline, roofs/eaves, balcony levels, tower, cliff edge | [Casas Colgadas - Cuenca (Explorer) (3080665244).jpg](https://commons.wikimedia.org/wiki/File:Casas_Colgadas_-_Cuenca_(Explorer)_(3080665244).jpg) | Gabriel Villena | CC BY 2.0 |
+| Casas Colgadas, Cuenca | Copied from the Madrid emblem; no new reference | | | |
+| Mount Nemrut | Mount Nemrut: tumulus cone, five seated statues on the terrace, row of fallen heads, terrace wall | [Nemrut Dagı Heykelleri.jpg](https://commons.wikimedia.org/wiki/File:Nemrut_Dag%C4%B1_Heykelleri.jpg) | Uğurgüler06 | CC0 |
+| Mount Nemrut | Copied from the Antalya emblem; no new reference | | | |
+| Oludeniz | Ölüdeniz Blue Lagoon: lagoon shoreline, sand spit, forested hill, leaning pine (paraglider added from the catalog, not in the photo) | [Oludeniz – Blue lagoon.jpg](https://commons.wikimedia.org/wiki/File:Oludeniz_%E2%80%93_Blue_lagoon.jpg) | Jongleur100 | Public domain |
+| Oludeniz | Copied from the Antalya emblem; no new reference | | | |
+| Giant's Causeway | Giant's Causeway: column mound outline, lit/shadow zones, shore rocks, foreground hexagon stones | [A tribute to you, Giants of the past (41178292914).jpg](https://commons.wikimedia.org/wiki/File:A_tribute_to_you,_Giants_of_the_past_(41178292914).jpg) | sagesolar | CC BY 2.0 |
+| Giant's Causeway | Copied from the Belfast emblem; no new reference | | | |
