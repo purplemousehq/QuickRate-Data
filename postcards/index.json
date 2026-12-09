@@ -10,6 +10,26 @@
     "greeting": "مرحبا!"
   },
   {
+    "id": "ae-fujairahfort",
+    "country": "AE",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "falcon",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "ae-jebeljais",
+    "country": "AE",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "falcon",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "ae-liwaoasis",
     "country": "AE",
     "region": null,
@@ -2456,6 +2476,16 @@
     "emblem": "atlantic-canary",
     "bundled": false,
     "greeting": "¡Hola!"
+  },
+  {
+    "id": "th-phiphiislands",
+    "country": "TH",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "elephant",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "th-watmahathatayutthaya",
