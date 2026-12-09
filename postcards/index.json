@@ -106,6 +106,16 @@
     "mediumX": 15
   },
   {
+    "id": "at-zellamsee",
+    "country": "AT",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "edelweiss",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "athens",
     "country": "GR",
     "region": null,
@@ -766,6 +776,16 @@
     "mediumX": -35
   },
   {
+    "id": "de-blackforest",
+    "country": "DE",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "cornflower",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "de-neuschwansteincastle",
     "country": "DE",
     "region": null,
@@ -1244,6 +1264,16 @@
     "mediumX": -10
   },
   {
+    "id": "hr-hvar",
+    "country": "HR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "dalmatian-dog",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "hr-plitvicelakes",
     "country": "HR",
     "region": null,
@@ -1254,6 +1284,16 @@
     "greeting": null,
     "mediumZoom": 1.0,
     "mediumX": 0
+  },
+  {
+    "id": "hr-rovinj",
+    "country": "HR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "dalmatian-dog",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "hu-tihanyabbey",
