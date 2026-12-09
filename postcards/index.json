@@ -1844,6 +1844,16 @@
     "greeting": null
   },
   {
+    "id": "my-cameronhighlands",
+    "country": "MY",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "hibiscus",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "my-mountkinabalu",
     "country": "MY",
     "region": null,
@@ -2556,6 +2566,16 @@
     "emblem": "atlantic-canary",
     "bundled": false,
     "greeting": "¡Hola!"
+  },
+  {
+    "id": "th-erawanfalls",
+    "country": "TH",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "elephant",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "th-phiphiislands",
