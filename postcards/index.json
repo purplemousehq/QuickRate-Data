@@ -1072,6 +1072,16 @@
     "greeting": "Merhaba!"
   },
   {
+    "id": "gr-delphi",
+    "country": "GR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "owl-of-athena",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "gr-meteora",
     "country": "GR",
     "region": null,
@@ -1082,6 +1092,16 @@
     "greeting": null,
     "mediumZoom": 1.1,
     "mediumX": -10
+  },
+  {
+    "id": "gr-navagiobeachzakynthos",
+    "country": "GR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "owl-of-athena",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "granada",
@@ -1888,6 +1908,16 @@
     "mediumX": 118
   },
   {
+    "id": "nl-kinderdijk",
+    "country": "NL",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "tulip",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "no-geirangerfjord",
     "country": "NO",
     "region": null,
@@ -2082,6 +2112,16 @@
     "greeting": "Ahoj!",
     "mediumZoom": 1.0,
     "mediumX": 0
+  },
+  {
+    "id": "pt-obidos",
+    "country": "PT",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "barcelos-rooster",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "pt-penapalacesintra",
