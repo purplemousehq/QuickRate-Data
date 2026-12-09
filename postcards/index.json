@@ -1956,6 +1956,16 @@
     "greeting": "Bonjour !"
   },
   {
+    "id": "nl-giethoorn",
+    "country": "NL",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "tulip",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "nl-keukenhof",
     "country": "NL",
     "region": null,
