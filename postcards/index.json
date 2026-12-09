@@ -536,6 +536,16 @@
     "greeting": "مرحبا!"
   },
   {
+    "id": "ch-chilloncastle",
+    "country": "CH",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "alpine-ibex",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "ch-landwasserviaduct",
     "country": "CH",
     "region": null,
@@ -546,6 +556,16 @@
     "greeting": null,
     "mediumZoom": 1.05,
     "mediumX": -18
+  },
+  {
+    "id": "ch-lauterbrunnen",
+    "country": "CH",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "alpine-ibex",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "chefchaouen",
@@ -598,6 +618,16 @@
     "lat": null,
     "lon": null,
     "emblem": "copihue-flower",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "cn-huangshan",
+    "country": "CN",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "giant-panda",
     "bundled": false,
     "greeting": null
   },

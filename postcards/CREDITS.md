@@ -519,3 +519,9 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Oludeniz | Copied from the Antalya emblem; no new reference | | | |
 | Giant's Causeway | Giant's Causeway: column mound outline, lit/shadow zones, shore rocks, foreground hexagon stones | [A tribute to you, Giants of the past (41178292914).jpg](https://commons.wikimedia.org/wiki/File:A_tribute_to_you,_Giants_of_the_past_(41178292914).jpg) | sagesolar | CC BY 2.0 |
 | Giant's Causeway | Copied from the Belfast emblem; no new reference | | | |
+| Chillon Castle | Castle towers, roofs, gallery and island outline | [Chillon 1900.jpg](https://commons.wikimedia.org/wiki/File:Chillon_1900.jpg) | Unknown author (photochrom, c. 1900) | Public domain |
+| Chillon Castle | Copied from the existing ibex emblem (same subject) | existing `svg/emblems/zurich.svg` | | |
+| Lauterbrunnen | Staubbach Falls, cliff face, chalets | [Staubbach Falls Summer.jpg](https://commons.wikimedia.org/wiki/File:Staubbach_Falls_Summer.jpg) | Nilington | Public domain |
+| Lauterbrunnen | Copied from the existing ibex emblem (same subject) | existing `svg/emblems/zurich.svg` | | |
+| Huangshan | Granite spire, pine crowns, ridge layers | [Mount-huangshan 53319729912.jpg](https://commons.wikimedia.org/wiki/File:Mount-huangshan_53319729912.jpg) | xiquinhosilva | CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) |
+| Huangshan | Copied from the existing panda emblem (same subject) | existing `svg/emblems/chengdu.svg` | | |
