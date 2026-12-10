@@ -1584,6 +1584,16 @@
     "greeting": null
   },
   {
+    "id": "kr-jeonjuhanokvillage",
+    "country": "KR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "korean-magpie",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "kr-seoraksan",
     "country": "KR",
     "region": null,
