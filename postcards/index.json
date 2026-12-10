@@ -1336,6 +1336,16 @@
     "greeting": "¡Hola!"
   },
   {
+    "id": "id-komodo",
+    "country": "ID",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "frangipani",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "id-mountbromo",
     "country": "ID",
     "region": null,
@@ -1366,7 +1376,27 @@
     "greeting": null
   },
   {
+    "id": "in-hampi",
+    "country": "IN",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "peacock",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "in-keralabackwaters",
+    "country": "IN",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "peacock",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "in-lakepalaceudaipur",
     "country": "IN",
     "region": null,
     "lat": null,
@@ -1855,6 +1885,16 @@
   },
   {
     "id": "my-cameronhighlands",
+    "country": "MY",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "hibiscus",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "my-malacca",
     "country": "MY",
     "region": null,
     "lat": null,
