@@ -578,3 +578,15 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Essaouira | Copied from the Marrakech emblem (same subject) | | | |
 | Raja Ampat | Piaynemo viewpoint over the lagoon: karst island with grey cliff faces, second headland, islets in turquoise water, far sea and horizon | [Piaynemo, Raja Ampat (39660320633).jpg](https://commons.wikimedia.org/wiki/File:Piaynemo,_Raja_Ampat_(39660320633).jpg) | peter harris | CC0 |
 | Raja Ampat | Copied from the existing frangipani emblem (svg/emblems/bali.svg, same subject) | existing `em-frangipani.imageset` | | |
+| Zakopane | Podhale log chalet: steep shingle roof, log courses, notched corners (Chochołów village street, same Podhale region) | [Chochołów.jpg](https://commons.wikimedia.org/wiki/File:Chochołów.jpg) | Aotearoa | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) |
+| Zakopane | Snowy Tatra ridge: rock streaks and spur shapes (style reference only) | [Winter in Tatry Mountains - Poland.jpg](https://commons.wikimedia.org/wiki/File:Winter_in_Tatry_Mountains_-_Poland.jpg) | Radek Kucharski | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) |
+| Zakopane | White stork: copied from em-white-stork | none | Existing QuickFX emblem | Own work |
+| Gdansk | Neptune Fountain, Artus Court facade, Długi Targ gables (traced) | [Gdańsk -Neptun i Dwór Artusa - Fountain Of Neptune - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Gdańsk_-Neptun_i_Dwór_Artusa_-_Fountain_Of_Neptune_-_panoramio.jpg) | krysi@ | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) |
+| Gdansk | White stork: copied from em-white-stork | none | Existing QuickFX emblem | Own work |
+| Kutna Hora | St Barbara apse: piers, windows, pinnacles, tent roofs (traced) | [Chrám svaté Barbory (Kutná hora).jpg](https://commons.wikimedia.org/wiki/File:Chrám_svaté_Barbory_(Kutná_hora).jpg) | Vojta.dolez | CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Kutna Hora | Linden leaf: copied from em-linden-leaf | none | Existing QuickFX emblem | Own work |
+| Aswan | Lateen sail and bank layout (felucca composed from two photos) | [Nile River, Feluccas, Aswan, Egypt.jpg](https://commons.wikimedia.org/wiki/File:Nile_River,_Feluccas,_Aswan,_Egypt.jpg) | Vyacheslav Argenberg | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) |
+| Aswan | Felucca hull (white, red waterline stripe), mast and granite boulders | [Aswan Nile R05.jpg](https://commons.wikimedia.org/wiki/File:Aswan_Nile_R05.jpg) | Marc Ryckaert (MJJR) | CC BY 3.0 (https://creativecommons.org/licenses/by/3.0) |
+| Aswan | Blue lotus: copied from em-blue-lotus | none | Existing QuickFX emblem | Own work |
+| Ninh Binh | Ninh Binh karst towers seen from the river (Trang An tour, same limestone landscape as Tam Coc): tall steep towers both sides, misty far ridges, rice-strip banks, sampans | [Vietnam, Ninh Binh, Trang An River.jpg](https://commons.wikimedia.org/wiki/File:Vietnam,_Ninh_Binh,_Trang_An_River.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
+| Ninh Binh | Copied from the Hanoi emblem (same subject) | | | |

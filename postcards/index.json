@@ -774,6 +774,16 @@
     "greeting": null
   },
   {
+    "id": "cz-kutnahora",
+    "country": "CZ",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "linden-leaf",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "danang",
     "country": "VN",
     "region": null,
@@ -903,6 +913,16 @@
   },
   {
     "id": "eg-abusimbel",
+    "country": "EG",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "blue-lotus",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "eg-aswan",
     "country": "EG",
     "region": null,
     "lat": null,
@@ -2232,7 +2252,27 @@
     "greeting": "Ciao!"
   },
   {
+    "id": "pl-gdansk",
+    "country": "PL",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "white-stork",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "pl-malborkcastle",
+    "country": "PL",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "white-stork",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "pl-zakopane",
     "country": "PL",
     "region": null,
     "lat": null,
@@ -3417,6 +3457,16 @@
   },
   {
     "id": "vn-hoian",
+    "country": "VN",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "lotus",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "vn-ninhbinh",
     "country": "VN",
     "region": null,
     "lat": null,
