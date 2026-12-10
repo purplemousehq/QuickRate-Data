@@ -1306,6 +1306,26 @@
     "greeting": null
   },
   {
+    "id": "hu-egercastle",
+    "country": "HU",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "red-paprika",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "hu-hortobagy",
+    "country": "HU",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "red-paprika",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "hu-tihanyabbey",
     "country": "HU",
     "region": null,
@@ -1564,6 +1584,16 @@
     "greeting": null
   },
   {
+    "id": "kr-seoraksan",
+    "country": "KR",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "korean-magpie",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "krakow",
     "country": "PL",
     "region": null,
@@ -1716,6 +1746,16 @@
     "lat": null,
     "lon": null,
     "emblem": "white-wagtail",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "ma-aitbenhaddou",
+    "country": "MA",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "fennec-fox",
     "bundled": false,
     "greeting": null
   },
