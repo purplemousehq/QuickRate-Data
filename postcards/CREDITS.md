@@ -576,3 +576,5 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Essaouira | Skala du Port: tower with three turrets, rampart wall with arches, cannon | [Skala du Port (js).jpg](https://commons.wikimedia.org/wiki/File:Skala_du_Port_(js).jpg) | Jerzy Strzelecki | CC BY 3.0 |
 | Essaouira | Bronze cannon colour and carriage | [Cannon Essaouira.JPG](https://commons.wikimedia.org/wiki/File:Cannon_Essaouira.JPG) | Rienna | Public domain |
 | Essaouira | Copied from the Marrakech emblem (same subject) | | | |
+| Raja Ampat | Piaynemo viewpoint over the lagoon: karst island with grey cliff faces, second headland, islets in turquoise water, far sea and horizon | [Piaynemo, Raja Ampat (39660320633).jpg](https://commons.wikimedia.org/wiki/File:Piaynemo,_Raja_Ampat_(39660320633).jpg) | peter harris | CC0 |
+| Raja Ampat | Copied from the existing frangipani emblem (svg/emblems/bali.svg, same subject) | existing `em-frangipani.imageset` | | |

@@ -1376,6 +1376,16 @@
     "greeting": null
   },
   {
+    "id": "id-rajaampat",
+    "country": "ID",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "frangipani",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "ie-cliffsofmoher",
     "country": "IE",
     "region": null,
