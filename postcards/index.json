@@ -1770,6 +1770,16 @@
     "greeting": null
   },
   {
+    "id": "ma-essaouira",
+    "country": "MA",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "fennec-fox",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "ma-merzouga",
     "country": "MA",
     "region": null,
@@ -2774,6 +2784,26 @@
     "greeting": "¡Hola!"
   },
   {
+    "id": "tw-jiufen",
+    "country": "TW",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "",
+    "bundled": false,
+    "greeting": null
+  },
+  {
+    "id": "tw-sunmoonlake",
+    "country": "TW",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "tw-tarokogorge",
     "country": "TW",
     "region": null,
@@ -3374,6 +3404,16 @@
     "emblem": "white-stork",
     "bundled": false,
     "greeting": "Labas!"
+  },
+  {
+    "id": "vn-hoian",
+    "country": "VN",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "lotus",
+    "bundled": false,
+    "greeting": null
   },
   {
     "id": "vn-sapa",
