@@ -590,3 +590,5 @@ All references are from Wikimedia Commons and are public domain, CC0 or CC BY. F
 | Aswan | Blue lotus: copied from em-blue-lotus | none | Existing QuickFX emblem | Own work |
 | Ninh Binh | Ninh Binh karst towers seen from the river (Trang An tour, same limestone landscape as Tam Coc): tall steep towers both sides, misty far ridges, rice-strip banks, sampans | [Vietnam, Ninh Binh, Trang An River.jpg](https://commons.wikimedia.org/wiki/File:Vietnam,_Ninh_Binh,_Trang_An_River.jpg) | Vyacheslav Argenberg | CC BY 4.0 |
 | Ninh Binh | Copied from the Hanoi emblem (same subject) | | | |
+| Pravcicka Gate | Arch span, opening, pillar and cliff mass, seen from the path in front (traced, scaled about 2.1x) | [Brama Pravčicka, Pravčická brána (20).jpg](https://commons.wikimedia.org/wiki/File:Brama_Pravčicka,_Pravčická_brána_(20).jpg) | MOs810 | CC BY 4.0 (https://creativecommons.org/licenses/by/4.0) |
+| Pravcicka Gate | Linden leaf: copied from em-linden-leaf | none | Existing QuickFX emblem | Own work |

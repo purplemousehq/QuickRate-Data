@@ -784,6 +784,16 @@
     "greeting": null
   },
   {
+    "id": "cz-pravcickagate",
+    "country": "CZ",
+    "region": null,
+    "lat": null,
+    "lon": null,
+    "emblem": "linden-leaf",
+    "bundled": false,
+    "greeting": null
+  },
+  {
     "id": "danang",
     "country": "VN",
     "region": null,
