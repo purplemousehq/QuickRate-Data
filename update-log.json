@@ -1,11 +1,6 @@
 {
   "updates": [
     {
-      "timestamp": "2026-10-28T14:00:14Z",
-      "source": "openexchangerates",
-      "rates_count": 161
-    },
-    {
       "timestamp": "2026-10-28T15:00:15Z",
       "source": "openexchangerates",
       "rates_count": 161
@@ -7197,6 +7192,11 @@
     },
     {
       "timestamp": "2026-12-27T22:00:24Z",
+      "source": "openexchangerates",
+      "rates_count": 161
+    },
+    {
+      "timestamp": "2026-12-27T23:00:24Z",
       "source": "openexchangerates",
       "rates_count": 161
     }
