@@ -1,6 +1,6 @@
 {
  "version": 1,
- "checked": "2026-10",
+ "checked": "2026-12",
  "rules": [
   {
    "code": "US-AK",
@@ -8801,7 +8801,7 @@
     }
    ],
    "shopPricesIncludeTax": true,
-   "shopNote": "10% is included in the price tag (shops must show tax-inclusive prices). Tourists can buy tax-free at tax-free shops; from 1 Nov 2026 this changes to a refund at departure."
+   "shopNote": "10% is included in the price tag (shops must show tax-inclusive prices). Since 1 Nov 2026 tourists pay the full price at tax-free shops and get the tax refunded at customs when they leave Japan (purchases of 5,000 yen or more per shop per day)."
   },
   {
    "code": "KR",
